@@ -1,0 +1,1 @@
+My project is an Employee Management System with DevOps automation. It is developed using Flask and SQLAlchemy. I integrated Git and GitHub for version control, Jenkins for CI/CD automation, and Docker for containerization. The pipeline automatically checks out the source code, installs dependencies, executes test cases and builds the Docker image.
